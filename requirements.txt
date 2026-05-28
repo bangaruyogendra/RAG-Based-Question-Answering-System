@@ -5,3 +5,5 @@ langgraph
 langchain-openai
 python-dotenv
 langchain_groq
+chromadb
+langchain_chroma

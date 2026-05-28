@@ -1,14 +1,14 @@
 from dotenv import load_dotenv
 load_dotenv()
 
-from langchain_core import __version__ as core_version
-# from langgraph import __version__ as lg_version
+from importlib.metadata import version
 # from langchain_openai import ChatOpenAI
 # from langchain_anthropic import ChatAnthropic
 from langchain_groq import ChatGroq
 
-print(f"langchain-core version:{core_version}")
-# print(f"langgraph version:{lg_version}")
+# print(f"langchain-core version:{version("langchain-core")}")
+# print(f"langgraph version:{version("langgraph")}")
+
 
 print()
 
